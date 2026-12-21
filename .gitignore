@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+third_party/
+*.exe
+.DS_Store

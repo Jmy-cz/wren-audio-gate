@@ -1,0 +1,20 @@
+# Inference (scripts/infer.py) needs only the first three.
+numpy
+soundfile
+onnxruntime
+
+# Data pipeline and training
+scipy
+requests
+matplotlib
+pystoi
+torch
+onnx
+
+# Evaluation: reference labels and baselines; calib_clarity.py also needs opencc
+faster-whisper
+webrtcvad-wheels
+opencc-python-reimplemented
+
+# Conversion to int8 TFLite (scripts/to_tflite.py, scripts/gen_testvec.py); the author ran these in a separate environment
+# tensorflow
