@@ -4,7 +4,7 @@ Wren is a 22k-parameter audio model for always-on recording devices. Once per se
 
 A voice activity detector asks whether someone is speaking. Wren asks whether the speech is usable, regardless of who is speaking, how far away they are, or whether the voice is live or played back.
 
-Paper: *Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller* (arXiv:ARXIV_ID_PENDING).
+Paper: *Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller* ([arXiv:2612.33478](https://arxiv.org/abs/2612.33478)).
 
 ## At a glance
 
@@ -121,7 +121,7 @@ The code and the model weights are released under the Apache License 2.0; see [L
   title  = {Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller},
   author = {Tian, Jian},
   year   = {2026},
-  eprint = {ARXIV_ID_PENDING},
+  eprint = {2612.33478},
   archivePrefix = {arXiv},
   primaryClass  = {cs.SD}
 }
