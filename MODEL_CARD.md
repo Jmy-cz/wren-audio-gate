@@ -32,7 +32,7 @@ Speakers, uploaders and background clips are disjoint across the training, valid
 
 ## Results
 
-On the synthetic test set, float and int8:
+On the synthetic test set, float model:
 
 | | Recall | Precision |
 |---|---|---|
